@@ -1,5 +1,4 @@
 # Winter_Computational_Bio
-# Computational Drug Discovery & Bioinformatics
 
 This repository contains the codes, Jupyter notebooks, datasets, practical exercises, and computational workflows used throughout the one-month training program.
 
